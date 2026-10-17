@@ -1,4 +1,8 @@
 projects:
+  - title: "waker"
+    description: "A dashboard for controlling local LLM-related services and WoL for my desktop."
+    link: "https://github.com/medidew/waker"
+    tags: [ai, go, self-hosted]
   - title: "lyrion-tui"
     description: "A terminal user interface for interacting with Lyrion Music Servers."
     link: "https://github.com/medidew/lyrion-tui"
@@ -26,4 +30,4 @@ projects:
   - title: "Application Tracker"
     description: "A backend API for a web application tracking job applications."
     link: "https://github.com/medidew/ApplicationTracker"
-    tags: [go, backend, api]
+    tags: [api, backend, go]

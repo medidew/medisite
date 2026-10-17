@@ -26,7 +26,9 @@ type Server struct {
 // New builds a Server, parsing all templates and registering routes.
 // templatesDir and staticDir must exist; a missing or unparseable template
 // is a startup error since it indicates broken wiring, not a content typo.
-func New(site *content.Site, templatesDir, staticDir string, logger *zap.Logger) (*Server, error) {
+// imagesDir (a post-image content directory) need not exist — a site with
+// no images yet just 404s /images/... requests.
+func New(site *content.Site, templatesDir, staticDir, imagesDir string, logger *zap.Logger) (*Server, error) {
 	if _, err := os.Stat(templatesDir); err != nil {
 		return nil, fmt.Errorf("templates directory: %w", err)
 	}
@@ -53,7 +55,7 @@ func New(site *content.Site, templatesDir, staticDir string, logger *zap.Logger)
 	}
 
 	s := &Server{site: site, pages: pages, logger: logger}
-	s.mux = newMux(s, staticDir)
+	s.mux = newMux(s, staticDir, newImagesHandler(imagesDir))
 	return s, nil
 }
 

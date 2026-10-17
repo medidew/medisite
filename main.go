@@ -33,7 +33,7 @@ func main() {
 	}
 	logger.Info("content loaded", zap.Int("posts", len(site.Posts)), zap.Int("projects", len(site.Projects)))
 
-	srv, err := web.New(site, cfg.TemplatesDir, cfg.StaticDir, logger)
+	srv, err := web.New(site, cfg.TemplatesDir, cfg.StaticDir, content.ImagesDir(cfg.ContentDir), logger)
 	if err != nil {
 		logger.Fatal("starting server", zap.Error(err))
 	}

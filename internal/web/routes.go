@@ -6,7 +6,7 @@ import "net/http"
 // exactly (a bare "/" would be a subtree match and swallow the catch-all
 // below); the trailing "/" pattern is the standard stdlib idiom for a
 // catch-all 404 since ServeMux has no built-in NotFound hook.
-func newMux(s *Server, staticDir string) *http.ServeMux {
+func newMux(s *Server, staticDir string, images http.Handler) *http.ServeMux {
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("GET /{$}", s.handleHome)
@@ -15,6 +15,7 @@ func newMux(s *Server, staticDir string) *http.ServeMux {
 	mux.HandleFunc("GET /portfolio", s.handlePortfolio)
 	mux.HandleFunc("GET /search", s.handleSearch)
 	mux.Handle("GET /static/", http.StripPrefix("/static/", http.FileServer(http.Dir(staticDir))))
+	mux.Handle("GET /images/", http.StripPrefix("/images/", images))
 	mux.HandleFunc("/", s.handleNotFound)
 
 	return mux
