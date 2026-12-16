@@ -1,6 +1,6 @@
 ---
 title: "ALDNOAH.ZERO Is Holding Me Hostage"
-date: 2026-12-14
+date: 2026-12-16
 tags: [anime, review, writing]
 summary: "ALDNOAH.ZERO could have been great but it does not follow through on its themes. So why does it occupy my mind so much?"
 ---
