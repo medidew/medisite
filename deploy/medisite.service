@@ -1,28 +1,13 @@
-# systemd unit for medisite (medidew.name), reverse-proxied by nginx.
-#
-# Install and redeploy: sudo ./deploy/install.sh
-#   Builds the binary, creates the "medisite" system user and /opt/medisite
-#   if needed, installs this unit, and (re)starts the service. Safe to
-#   re-run after any code, config, template, or static change — see that
-#   script's header for exactly what it does and does not touch (notably,
-#   it never overwrites content/ once it exists, so posts and portfolio
-#   entries edited directly on the server are never clobbered by a
-#   redeploy).
-#
-# Config: /etc/medisite/config.yaml.
-#
-# Logs: journalctl -u medisite -f, and /var/log/medisite/medisite.log (the
-# log_file path from config.yaml), which the service account needs write
-# access to — covered by ReadWritePaths below.
-
 [Unit]
-Description=medisite web server (medidew.name)
+Description=medisite web server
 After=network.target
+
+# if the service tries to start >5 times in 60 seconds, stop
 StartLimitIntervalSec=60
 StartLimitBurst=5
 
 [Service]
-Type=simple
+Type=exec
 User=medisite
 Group=medisite
 WorkingDirectory=/opt/medisite
@@ -30,16 +15,10 @@ ExecStart=/opt/medisite/medisite -config /etc/medisite/config.yaml
 Restart=on-failure
 RestartSec=5
 
-# Sandboxing. medisite listens on 127.0.0.1 (an unprivileged port), only
-# reads its working directory and config file, and writes only its log
-# file, so no elevated capabilities or broad filesystem access are
-# required. /etc/medisite is covered by the default read access under
-# ProtectSystem=strict (reads aren't restricted, only writes); only the
-# log directory needs to be listed in ReadWritePaths.
+# overkill sandboxing because qwen is special or something
 NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
-ReadWritePaths=/var/log/medisite
 PrivateTmp=true
 ProtectKernelTunables=true
 ProtectKernelModules=true
@@ -53,6 +32,9 @@ MemoryDenyWriteExecute=true
 RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
 CapabilityBoundingSet=
 AmbientCapabilities=
+
+# allow log writing
+ReadWritePaths=/var/log/medisite
 
 [Install]
 WantedBy=multi-user.target

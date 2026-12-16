@@ -1,7 +1,7 @@
 ---
 title: "wow, cool website. shame Claude made it."
 date: 2026-09-14
-tags: [projects, selfhosting, ai]
+tags: [ai, projects, selfhosting]
 summary: "Claude Code is awesome and that really annoys me."
 ---
 **You know, I've had [medidew.name](/) for a long time now.** Around half a year, I think. I originally only bought it because I needed a domain to host a Bluesky PDS and a Matrix server, and it wasn't exactly a huge expense to put towards that purpose.

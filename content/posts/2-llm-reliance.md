@@ -1,8 +1,8 @@
 ---
 title: "The Ethics and Psychology of Using LLMs"
 date: 2026-10-17
-tags: [projects, selfhosting, ai, privacy, open-source]
-summary: "I dove into AI head-first and now I have two RTX 5060 Ti 16GBs and crippling anxiety for my future skillset. LLMs are both awesome and terrifying, and more than ever I feel the need to both use them and run from them."
+tags: [ai, open-source, privacy, projects, selfhosting]
+summary: "I dove into AI head-first and now I have two RTX 5060 Ti 16GBs and crippling anxiety for my future skillset."
 ---
 **DISCLAIMER:** This is a blog and these are my personal thoughts. Don't let the title fool you. Don't use me as a source of factual information or expect professional levels of expertise and discussion in what is primarily a written experience personal to me. There's a reason I don't include proper citations or structure these like research papers. Do your own research!
 
@@ -20,13 +20,13 @@ Let's start with what I've been up to.
 
 ## Claude Code vs. The Desire for Tech Independence
 
-I've mentioned before that I self-host this website, among a few other things. My position on software as a service and the trend towards renting compute should be clear from that alone, as if using Linux and staying as far away from Microsoft as possible wasn't enough of a giveaway.
+I've mentioned before that I self-host this website, among a few other things. My position on both Software as a Service and the trend towards renting compute should be clear from that alone, as if using Linux and staying as far away from Microsoft as possible wasn't enough of a giveaway.
 
-The idea of every action I take when using a service being *logged* and *stored* and *sold* and *processed* by *third-party vendors* sickens me and makes me feel more like a cog in a very large machine than a person trying to use tech to do and make cool things. So I prefer to do stuff where my data never has to leave my machine as much as possible.
+The idea of every action I take when using a service being *logged* and *stored* and *sold* and *processed* by third-party vendors sickens me and makes me feel more like a cog in a very large machine than a person using tech to try and do cool things. So I prefer to work where my data never has to leave my machine as much as possible.
 
-But of course, a month ago, I put up my first blog post on this website talking all about **Claude Code** and how incredibly competent it is. I used it to make this website because I've written web servers before and didn't want to do a front-end. I've since also used it to make a niche [terminal user interface](https://github.com/medidew/lyrion-tui) I had been putting off. I can't deny how useful it is.
+But of course, a month ago, I put up my first blog post on this website talking all about Claude Code and how incredibly competent it is. I used it to make this website because I've written web servers before and didn't want to do a front-end. I've since also used it to make a niche [terminal user interface](https://github.com/medidew/lyrion-tui) I had been putting off. I can't deny how useful it is.
 
-Yet I do not control Claude. Every prompt I send goes directly to Anthropic and all I have is their word on how that data will be used. They could build a profile on me if they so wanted, and I wouldn't trust them (nor anyone else) not to even if they promised not to. Using Claude Code therefore runs directly contrary to my preference on data privacy, but I was willing to make the concession because of just how useful frontier models have proven to be. I didn't want to be 'behind' everyone else by avoiding cloud models any longer than I had been.
+Yet I do not control Claude. Every prompt I send goes directly to Anthropic and all I have is their word on how that data will be used. They could build a profile on me if they so wanted, and I wouldn't trust them (nor anyone else) not to even if they promised not to. Using Claude Code therefore runs directly contrary to my personal policy on data privacy, but I was willing to make the concession because of just how useful frontier models have proven to be. I didn't want to be 'behind' everyone else by avoiding cloud models (or LLMs in general) any longer than I had been.
 
 That didn't stop me from looking into local alternatives.
 
@@ -56,25 +56,25 @@ Assuming you have access to the internet, the existence of these two groups is n
 
 For example...
 
-**Artists, creators, and anyone who takes pride in the quality of their work** do not appreciate having their art form or skillset infringed upon and their community diluted by low-quality AI generations that miss the subtlety of their craft, especially given that a lot of creative works have been trained on without permission. Myself? I like to write novels sometimes and&mdash;while most of that work will probably never see the light of day&mdash;I feel nothing but contempt for people who substitute the entire creative process for the output of an LLM. What's the point in sharing a novel if it isn't written by a person, injected with their thoughts and views and commentary? Are you just trying to make money or are you writing about something you actually care about? What are you learning or injecting if it's the latter?
+**Artists, creators, and anyone who takes pride in the quality of their work** do not appreciate having their art form or skillset infringed upon and their community diluted by low-quality AI generations that miss the subtlety of their craft, especially given that a lot of creative works have been trained on without permission. Myself? I like to write novels sometimes and&mdash;while most of that work will probably never see the light of day&mdash;I feel nothing but contempt for people who substitute the entire creative process for the output of an LLM. What's the point in sharing a novel if it isn't written by a person, injected with their thoughts and views and commentary? Are you just trying to make money or are you writing about something you actually care about? What are you learning if it's the latter? How much of 'you' is being injected into the work and how much is soulless?
 
 It doesn't sit right with me.
 
 On the other hand, **engineers, clerical workers, or people who are more concerned with finding a solution than having the solution be perfect** have a very legitimate use case for LLMs, and barring any restrictions around data protection laws they would be daft not to use them to increase their productivity. If an LLM can ship software features faster than I can for a commercial product, shouldn't I use it? What about writing or reading documentation that would otherwise prove to be time-consuming?
 
-LLMs are also great for substituting skills you don't have. If you don't have any idea how to make a website but you know what you want that website to look like and you can give clear instructions, you'll probably be very pleased with the result if you give those instructions to Claude. You might ostracise every web designer in the process, but you can't deny it's cheaper. I can't imagine being a web designer and watching potential clients churn out AI-generated websites when you know you could make something better. I would be pissed...
+LLMs are also great for substituting skills you don't have. If you don't have any idea how to make a website but you know what you want that website to look like and you can give clear instructions, you'll probably be very pleased with the result if you give those instructions to Claude. You might not be able to review the result very well, and you'll ostracise every web designer in the process, but you can't deny it's cheaper. I can't imagine being a web designer and watching potential clients churn out AI-generated websites when you know you could make something better. I would be pissed...
 
-Now, I doubt I have encompassed the thoughts and feelings of everyone who does or doesn't want to use LLMs, but the point is that none of the groups and use cases I've listed have any inherent ill intentions. You can see where they're all coming from, and they clearly have different priorities, but no one here is ignorantly declaring that AI users are scum of the earth, and not everyone promoting AI is trying to put you out of a job. Some people are righteously frustrated and others are just trying to get stuff done.
+Now, I doubt I have encompassed the thoughts and feelings of everyone who does or doesn't want to use LLMs, but the point is that none of the groups and use cases I've listed have any inherent ill intentions. You can see where they're all coming from, and they clearly have different priorities, but no one here is ignorantly declaring that AI users are scum of the earth and not everyone promoting AI is trying to put you out of a job. Some people are righteously frustrated and others are just trying to get stuff done.
 
 So should you use it?
 
-***Well...* yes, and no**. Although if you can't decide for yourself then you're already halfway there to be honest.
+*Well...* yes, and no. Although if you can't decide for yourself then you're already halfway there to be honest.
 
 I think that any one person's answer comes down to a balance of practicality against their moral compass and where they're willing to compromise. Because I definitely feel like I'm compromising. If it was as simple as putting yourself at a disadvantage by not using it then it would be pointless to ask such a question, but you cannot separate LLMs from the data used to train them and there *are* legitimate concerns here.
 
 ## Training Data from the Seven Seas
 
-A lot of commercial AI models are (allegedly) trained on data that contains copyrighted intellectual property. Books, scripts, artwork, etc. that the large tech companies making these models didn't have the permission or licenses to use in training. So for my artistically inclined friends out there, when someone uses an LLM to produce or edit a literary work, for example, it feels like they're profiting off the hard work of the people that came before them without anyone subsidising the cost. Same with art and images. Same with video. These models learned, in part, how to do what they do without the consent of the people who own the content they were trained on.
+A lot of commercial AI models are (allegedly) trained on data that contains copyrighted intellectual property. Books, scripts, artwork, etc. that the large tech companies making these models didn't have the permission or licenses to use in training. So for my artistically inclined friends out there, when someone uses an LLM to produce or edit a passage in a literary work, for example, it feels like they're profiting off the hard work of the people that came before them without anyone subsidising the cost. Same with art and images. Same with video. These models learned, in part, how to do what they do without the consent of the people who own the content they were trained on.
 
 In my opinion, that should leave a poor taste in anyone's mouth. Most of those people were just doing honest work.
 
